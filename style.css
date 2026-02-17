@@ -1,0 +1,75 @@
+* {
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #f3f4f6;
+    height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Box */
+
+.container {
+    width: 350px;
+    background: white;
+    padding: 25px;
+    border-radius: 8px;
+
+    box-shadow: 0 0 10px rgba(0,0,0,0.2);
+    text-align: center;
+}
+
+/* Inputs */
+
+input {
+    width: 100%;
+    padding: 10px;
+    margin: 8px 0;
+
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+/* Button */
+
+button {
+    width: 100%;
+    padding: 10px;
+
+    background: #2563eb;
+    color: white;
+
+    border: none;
+    border-radius: 5px;
+
+    cursor: pointer;
+}
+
+button:hover {
+    background: #1d4ed8;
+}
+
+/* Logout Button */
+
+#logoutBtn {
+    background: #dc2626;
+}
+
+/* Error */
+
+#errorMsg {
+    color: red;
+    margin-top: 10px;
+    font-weight: bold;
+}
+
+/* Hide */
+
+.hidden {
+    display: none;
+}
